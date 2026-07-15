@@ -1,0 +1,25 @@
+2025-09-25 22:19:01,508 INFO    MainThread:132430 [wandb_setup.py:_flush():76] Current SDK version is 0.17.4
+2025-09-25 22:19:01,508 INFO    MainThread:132430 [wandb_setup.py:_flush():76] Configure stats pid to 132430
+2025-09-25 22:19:01,508 INFO    MainThread:132430 [wandb_setup.py:_flush():76] Loading settings from /apps/users/lxy_xingyx/.config/wandb/settings
+2025-09-25 22:19:01,508 INFO    MainThread:132430 [wandb_setup.py:_flush():76] Loading settings from /apps/users/lxy_xingyx/wangmingfan/SFDFusion-spa/wandb/settings
+2025-09-25 22:19:01,508 INFO    MainThread:132430 [wandb_setup.py:_flush():76] Loading settings from environment variables: {}
+2025-09-25 22:19:01,508 INFO    MainThread:132430 [wandb_setup.py:_flush():76] Inferring run settings from compute environment: {'program_relpath': 'train.py', 'program_abspath': '/apps/users/lxy_xingyx/wangmingfan/SFDFusion-spa/train.py', 'program': '/apps/users/lxy_xingyx/wangmingfan/SFDFusion-spa/train.py'}
+2025-09-25 22:19:01,508 INFO    MainThread:132430 [wandb_setup.py:_flush():76] Applying login settings: {'api_key': '***REDACTED***'}
+2025-09-25 22:19:01,508 INFO    MainThread:132430 [wandb_init.py:_log_setup():529] Logging user logs to /apps/users/lxy_xingyx/wangmingfan/SFDFusion-spa/wandb/offline-run-20250925_221901-cwkg2g7v/logs/debug.log
+2025-09-25 22:19:01,509 INFO    MainThread:132430 [wandb_init.py:_log_setup():530] Logging internal logs to /apps/users/lxy_xingyx/wangmingfan/SFDFusion-spa/wandb/offline-run-20250925_221901-cwkg2g7v/logs/debug-internal.log
+2025-09-25 22:19:01,509 INFO    MainThread:132430 [wandb_init.py:init():569] calling init triggers
+2025-09-25 22:19:01,509 INFO    MainThread:132430 [wandb_init.py:init():576] wandb.init called with sweep_config: {}
+config: {'dataset_root': './MSRS', 'dataset_name': 'MSRS', 'seed': 3407, 'have_seg_label': False, 'project_name': 'SFDFusion', 'exp_name': 'model-1_1_10_28', 'resume': None, 'img_size': 320, 'log_level': 'INFO', 'wandb_mode': 'offline', 'start_epoch': 0, 'num_epochs': 50, 'epoch_gap': 50, 'batch_size': 2, 'num_workers': 0, 'lr_i': 0.0005, 'lr_f': 0.1, 'momentum': 0.937, 'coeff_content': 1, 'coeff_ssim': 1, 'coeff_saliency': 10, 'coeff_fre': 1, 'coeff_gradient': 1}
+2025-09-25 22:19:01,509 INFO    MainThread:132430 [wandb_init.py:init():619] starting backend
+2025-09-25 22:19:01,509 INFO    MainThread:132430 [wandb_init.py:init():623] setting up manager
+2025-09-25 22:19:01,510 INFO    MainThread:132430 [backend.py:_multiprocessing_setup():105] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2025-09-25 22:19:01,511 INFO    MainThread:132430 [wandb_init.py:init():631] backend started and connected
+2025-09-25 22:19:01,514 INFO    MainThread:132430 [wandb_init.py:init():720] updated telemetry
+2025-09-25 22:19:01,514 INFO    MainThread:132430 [wandb_init.py:init():753] communicating run to backend with 90.0 second timeout
+2025-09-25 22:19:01,518 INFO    MainThread:132430 [wandb_init.py:init():804] starting run threads in backend
+2025-09-25 22:19:07,551 INFO    MainThread:132430 [wandb_run.py:_console_start():2380] atexit reg
+2025-09-25 22:19:07,551 INFO    MainThread:132430 [wandb_run.py:_redirect():2235] redirect: wrap_raw
+2025-09-25 22:19:07,551 INFO    MainThread:132430 [wandb_run.py:_redirect():2300] Wrapping output streams.
+2025-09-25 22:19:07,551 INFO    MainThread:132430 [wandb_run.py:_redirect():2325] Redirects installed.
+2025-09-25 22:19:07,554 INFO    MainThread:132430 [wandb_init.py:init():847] run started, returning control to user process
+2025-09-25 22:19:13,179 WARNING MsgRouterThr:132430 [router.py:message_loop():77] message_loop has been closed

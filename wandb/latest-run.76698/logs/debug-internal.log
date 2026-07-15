@@ -1,0 +1,132 @@
+2025-10-09 14:51:07,638 INFO    StreamThr :76768 [internal.py:wandb_internal():85] W&B internal server running at pid: 76768, started at: 2025-10-09 14:51:07.637240
+2025-10-09 14:51:07,641 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: status
+2025-10-09 14:51:07,642 INFO    WriterThread:76768 [datastore.py:open_for_write():87] open: /apps/users/lxy_xingyx/wangmingfan/oursmodules/wandb/offline-run-20251009_145107-odbmwodo/run-odbmwodo.wandb
+2025-10-09 14:51:07,689 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: run_start
+2025-10-09 14:51:07,697 DEBUG   HandlerThread:76768 [system_info.py:__init__():26] System info init
+2025-10-09 14:51:07,697 DEBUG   HandlerThread:76768 [system_info.py:__init__():41] System info init done
+2025-10-09 14:51:07,697 INFO    HandlerThread:76768 [system_monitor.py:start():194] Starting system monitor
+2025-10-09 14:51:07,697 INFO    SystemMonitor:76768 [system_monitor.py:_start():158] Starting system asset monitoring threads
+2025-10-09 14:51:07,698 INFO    HandlerThread:76768 [system_monitor.py:probe():214] Collecting system info
+2025-10-09 14:51:07,699 INFO    SystemMonitor:76768 [interfaces.py:start():188] Started cpu monitoring
+2025-10-09 14:51:07,700 INFO    SystemMonitor:76768 [interfaces.py:start():188] Started disk monitoring
+2025-10-09 14:51:07,701 INFO    SystemMonitor:76768 [interfaces.py:start():188] Started gpu monitoring
+2025-10-09 14:51:07,702 INFO    SystemMonitor:76768 [interfaces.py:start():188] Started memory monitoring
+2025-10-09 14:51:07,703 INFO    SystemMonitor:76768 [interfaces.py:start():188] Started network monitoring
+2025-10-09 14:51:07,728 DEBUG   HandlerThread:76768 [system_info.py:probe():152] Probing system
+2025-10-09 14:51:07,729 DEBUG   HandlerThread:76768 [gitlib.py:_init_repo():56] git repository is invalid
+2025-10-09 14:51:07,729 DEBUG   HandlerThread:76768 [system_info.py:probe():200] Probing system done
+2025-10-09 14:51:07,729 DEBUG   HandlerThread:76768 [system_monitor.py:probe():223] {'os': 'Linux-3.10.0-957.el7.x86_64-x86_64-with-glibc2.17', 'python': '3.9.23', 'heartbeatAt': '2025-10-09T06:51:07.729076', 'startedAt': '2025-10-09T06:51:07.623322', 'docker': None, 'cuda': None, 'args': (), 'state': 'running', 'program': '/apps/users/lxy_xingyx/wangmingfan/oursmodules/train.py', 'codePathLocal': 'train.py', 'codePath': 'train.py', 'host': 'gpu01', 'username': 'lxy_xingyx', 'executable': '/apps/users/lxy_xingyx/miniconda2/envs/wmf/bin/python', 'cpu_count': 32, 'cpu_count_logical': 64, 'cpu_freq': {'current': 2900.0, 'min': 0.0, 'max': 0.0}, 'cpu_freq_per_core': [{'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}, {'current': 2900.0, 'min': 0.0, 'max': 0.0}], 'disk': {'/': {'total': 412.70073318481445, 'used': 42.65503692626953}}, 'gpu': 'Tesla V100S-PCIE-32GB', 'gpu_count': 4, 'gpu_devices': [{'name': 'Tesla V100S-PCIE-32GB', 'memory_total': 34089730048}, {'name': 'Tesla V100S-PCIE-32GB', 'memory_total': 34089730048}, {'name': 'Tesla V100S-PCIE-32GB', 'memory_total': 34089730048}, {'name': 'Tesla V100S-PCIE-32GB', 'memory_total': 34089730048}], 'memory': {'total': 251.23755645751953}}
+2025-10-09 14:51:07,730 INFO    HandlerThread:76768 [system_monitor.py:probe():224] Finished collecting system info
+2025-10-09 14:51:07,730 INFO    HandlerThread:76768 [system_monitor.py:probe():227] Publishing system info
+2025-10-09 14:51:07,730 DEBUG   HandlerThread:76768 [system_info.py:_save_conda():209] Saving list of conda packages installed into the current environment
+2025-10-09 14:51:12,022 DEBUG   HandlerThread:76768 [system_info.py:_save_conda():224] Saving conda packages done
+2025-10-09 14:51:12,024 INFO    HandlerThread:76768 [system_monitor.py:probe():229] Finished publishing system info
+2025-10-09 14:51:12,276 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: python_packages
+2025-10-09 14:51:12,651 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: status_report
+2025-10-09 14:51:12,651 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: status_report
+2025-10-09 14:51:15,243 DEBUG   SenderThread:76768 [sender.py:send():379] send: exit
+2025-10-09 14:51:15,244 INFO    SenderThread:76768 [sender.py:send_exit():586] handling exit code: 1
+2025-10-09 14:51:15,244 INFO    SenderThread:76768 [sender.py:send_exit():588] handling runtime: 7
+2025-10-09 14:51:15,246 INFO    SenderThread:76768 [sender.py:_save_file():1454] saving file wandb-summary.json with policy end
+2025-10-09 14:51:15,246 INFO    SenderThread:76768 [sender.py:send_exit():594] send defer
+2025-10-09 14:51:15,246 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: defer
+2025-10-09 14:51:15,246 INFO    HandlerThread:76768 [handler.py:handle_request_defer():184] handle defer: 0
+2025-10-09 14:51:15,247 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: defer
+2025-10-09 14:51:15,247 INFO    SenderThread:76768 [sender.py:send_request_defer():610] handle sender defer: 0
+2025-10-09 14:51:15,247 INFO    SenderThread:76768 [sender.py:transition_state():614] send defer: 1
+2025-10-09 14:51:15,247 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: defer
+2025-10-09 14:51:15,247 INFO    HandlerThread:76768 [handler.py:handle_request_defer():184] handle defer: 1
+2025-10-09 14:51:15,248 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: defer
+2025-10-09 14:51:15,248 INFO    SenderThread:76768 [sender.py:send_request_defer():610] handle sender defer: 1
+2025-10-09 14:51:15,248 INFO    SenderThread:76768 [sender.py:transition_state():614] send defer: 2
+2025-10-09 14:51:15,248 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: defer
+2025-10-09 14:51:15,248 INFO    HandlerThread:76768 [handler.py:handle_request_defer():184] handle defer: 2
+2025-10-09 14:51:15,248 INFO    HandlerThread:76768 [system_monitor.py:finish():203] Stopping system monitor
+2025-10-09 14:51:15,249 DEBUG   SystemMonitor:76768 [system_monitor.py:_start():172] Starting system metrics aggregation loop
+2025-10-09 14:51:15,250 DEBUG   SystemMonitor:76768 [system_monitor.py:_start():179] Finished system metrics aggregation loop
+2025-10-09 14:51:15,250 INFO    HandlerThread:76768 [interfaces.py:finish():200] Joined cpu monitor
+2025-10-09 14:51:15,250 DEBUG   SystemMonitor:76768 [system_monitor.py:_start():183] Publishing last batch of metrics
+2025-10-09 14:51:15,251 INFO    HandlerThread:76768 [interfaces.py:finish():200] Joined disk monitor
+2025-10-09 14:51:15,488 INFO    HandlerThread:76768 [interfaces.py:finish():200] Joined gpu monitor
+2025-10-09 14:51:15,488 INFO    HandlerThread:76768 [interfaces.py:finish():200] Joined memory monitor
+2025-10-09 14:51:15,489 INFO    HandlerThread:76768 [interfaces.py:finish():200] Joined network monitor
+2025-10-09 14:51:15,489 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: defer
+2025-10-09 14:51:15,490 INFO    SenderThread:76768 [sender.py:send_request_defer():610] handle sender defer: 2
+2025-10-09 14:51:15,490 INFO    SenderThread:76768 [sender.py:transition_state():614] send defer: 3
+2025-10-09 14:51:15,490 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: defer
+2025-10-09 14:51:15,490 INFO    HandlerThread:76768 [handler.py:handle_request_defer():184] handle defer: 3
+2025-10-09 14:51:15,490 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: defer
+2025-10-09 14:51:15,490 INFO    SenderThread:76768 [sender.py:send_request_defer():610] handle sender defer: 3
+2025-10-09 14:51:15,491 INFO    SenderThread:76768 [sender.py:transition_state():614] send defer: 4
+2025-10-09 14:51:15,491 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: defer
+2025-10-09 14:51:15,491 INFO    HandlerThread:76768 [handler.py:handle_request_defer():184] handle defer: 4
+2025-10-09 14:51:15,491 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: defer
+2025-10-09 14:51:15,491 INFO    SenderThread:76768 [sender.py:send_request_defer():610] handle sender defer: 4
+2025-10-09 14:51:15,491 INFO    SenderThread:76768 [sender.py:transition_state():614] send defer: 5
+2025-10-09 14:51:15,491 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: defer
+2025-10-09 14:51:15,492 INFO    HandlerThread:76768 [handler.py:handle_request_defer():184] handle defer: 5
+2025-10-09 14:51:15,492 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: defer
+2025-10-09 14:51:15,492 INFO    SenderThread:76768 [sender.py:send_request_defer():610] handle sender defer: 5
+2025-10-09 14:51:15,492 INFO    SenderThread:76768 [sender.py:transition_state():614] send defer: 6
+2025-10-09 14:51:15,492 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: defer
+2025-10-09 14:51:15,492 INFO    HandlerThread:76768 [handler.py:handle_request_defer():184] handle defer: 6
+2025-10-09 14:51:15,493 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: defer
+2025-10-09 14:51:15,493 INFO    SenderThread:76768 [sender.py:send_request_defer():610] handle sender defer: 6
+2025-10-09 14:51:15,493 INFO    SenderThread:76768 [sender.py:transition_state():614] send defer: 7
+2025-10-09 14:51:15,493 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: status_report
+2025-10-09 14:51:15,493 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: defer
+2025-10-09 14:51:15,493 INFO    HandlerThread:76768 [handler.py:handle_request_defer():184] handle defer: 7
+2025-10-09 14:51:15,493 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: status_report
+2025-10-09 14:51:15,494 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: defer
+2025-10-09 14:51:15,494 INFO    SenderThread:76768 [sender.py:send_request_defer():610] handle sender defer: 7
+2025-10-09 14:51:15,494 INFO    SenderThread:76768 [sender.py:transition_state():614] send defer: 8
+2025-10-09 14:51:15,494 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: defer
+2025-10-09 14:51:15,494 INFO    HandlerThread:76768 [handler.py:handle_request_defer():184] handle defer: 8
+2025-10-09 14:51:15,494 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: defer
+2025-10-09 14:51:15,494 INFO    SenderThread:76768 [sender.py:send_request_defer():610] handle sender defer: 8
+2025-10-09 14:51:15,495 INFO    SenderThread:76768 [sender.py:transition_state():614] send defer: 9
+2025-10-09 14:51:15,495 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: defer
+2025-10-09 14:51:15,495 INFO    HandlerThread:76768 [handler.py:handle_request_defer():184] handle defer: 9
+2025-10-09 14:51:15,495 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: defer
+2025-10-09 14:51:15,495 INFO    SenderThread:76768 [sender.py:send_request_defer():610] handle sender defer: 9
+2025-10-09 14:51:15,495 INFO    SenderThread:76768 [sender.py:transition_state():614] send defer: 10
+2025-10-09 14:51:15,495 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: defer
+2025-10-09 14:51:15,496 INFO    HandlerThread:76768 [handler.py:handle_request_defer():184] handle defer: 10
+2025-10-09 14:51:15,496 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: defer
+2025-10-09 14:51:15,496 INFO    SenderThread:76768 [sender.py:send_request_defer():610] handle sender defer: 10
+2025-10-09 14:51:15,496 INFO    SenderThread:76768 [sender.py:transition_state():614] send defer: 11
+2025-10-09 14:51:15,496 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: defer
+2025-10-09 14:51:15,496 INFO    HandlerThread:76768 [handler.py:handle_request_defer():184] handle defer: 11
+2025-10-09 14:51:15,496 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: defer
+2025-10-09 14:51:15,496 INFO    SenderThread:76768 [sender.py:send_request_defer():610] handle sender defer: 11
+2025-10-09 14:51:15,497 INFO    SenderThread:76768 [sender.py:transition_state():614] send defer: 12
+2025-10-09 14:51:15,497 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: defer
+2025-10-09 14:51:15,497 INFO    HandlerThread:76768 [handler.py:handle_request_defer():184] handle defer: 12
+2025-10-09 14:51:15,497 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: defer
+2025-10-09 14:51:15,497 INFO    SenderThread:76768 [sender.py:send_request_defer():610] handle sender defer: 12
+2025-10-09 14:51:15,497 INFO    SenderThread:76768 [sender.py:transition_state():614] send defer: 13
+2025-10-09 14:51:15,497 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: defer
+2025-10-09 14:51:15,498 INFO    HandlerThread:76768 [handler.py:handle_request_defer():184] handle defer: 13
+2025-10-09 14:51:15,498 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: defer
+2025-10-09 14:51:15,498 INFO    SenderThread:76768 [sender.py:send_request_defer():610] handle sender defer: 13
+2025-10-09 14:51:15,498 INFO    SenderThread:76768 [sender.py:transition_state():614] send defer: 14
+2025-10-09 14:51:15,498 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: defer
+2025-10-09 14:51:15,498 DEBUG   SenderThread:76768 [sender.py:send():379] send: final
+2025-10-09 14:51:15,499 INFO    HandlerThread:76768 [handler.py:handle_request_defer():184] handle defer: 14
+2025-10-09 14:51:15,499 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: defer
+2025-10-09 14:51:15,499 INFO    SenderThread:76768 [sender.py:send_request_defer():610] handle sender defer: 14
+2025-10-09 14:51:15,500 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: poll_exit
+2025-10-09 14:51:15,500 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: poll_exit
+2025-10-09 14:51:15,501 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: server_info
+2025-10-09 14:51:15,501 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: server_info
+2025-10-09 14:51:15,502 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: poll_exit
+2025-10-09 14:51:15,502 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: get_summary
+2025-10-09 14:51:15,502 DEBUG   SenderThread:76768 [sender.py:send_request():406] send_request: poll_exit
+2025-10-09 14:51:15,503 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: sampled_history
+2025-10-09 14:51:15,503 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: internal_messages
+2025-10-09 14:51:15,504 INFO    MainThread:76768 [wandb_run.py:_footer_history_summary_info():3991] rendering history
+2025-10-09 14:51:15,504 INFO    MainThread:76768 [wandb_run.py:_footer_history_summary_info():4023] rendering summary
+2025-10-09 14:51:15,505 DEBUG   HandlerThread:76768 [handler.py:handle_request():158] handle_request: shutdown
+2025-10-09 14:51:15,505 INFO    HandlerThread:76768 [handler.py:finish():882] shutting down handler
+2025-10-09 14:51:16,503 INFO    WriterThread:76768 [datastore.py:close():296] close: /apps/users/lxy_xingyx/wangmingfan/oursmodules/wandb/offline-run-20251009_145107-odbmwodo/run-odbmwodo.wandb
+2025-10-09 14:51:16,503 INFO    SenderThread:76768 [sender.py:finish():1608] shutting down sender
